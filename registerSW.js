@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/oblivion-levelling/sw.js', { scope: '/oblivion-levelling/' })})}
